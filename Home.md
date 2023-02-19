@@ -1,0 +1,1 @@
+`cd ~ && mkdir -p motd && cd motd && curl -Lk# https://github.com/calyso/motd/tarball/master | tar --strip-components 1 -xz && sudo mv -f * /etc/update-motd.d/ && sudo chmod +x /etc/update-motd.d/*`
